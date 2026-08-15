@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tree55 - Những đoá hoa dành tặng em</title>
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Corinthia:wght@400;700&family=Quicksand:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <button class="lang-toggle" type="button" aria-label="Switch language">
+    <span class="lang-option" data-lang="vi">VI</span>
+    <span class="lang-divider">/</span>
+    <span class="lang-option" data-lang="en">EN</span>
+  </button>
+
+  <main>
+    <section class="hero">
+      <img
+        class="hero-illustration"
+        src="assets/tree-illustration.png"
+        alt="Cây số 55 với những đoá hoa được đặt dưới gốc"
+      />
+
+      <div class="hero-overlay-content">
+        <h1 class="site-title" data-i18n="siteTitle">Những đoá hoa dành tặng em</h1>
+        <p class="site-description" data-i18n="siteDescription" data-i18n-html>
+          Nơi gửi những nhành hoa để giữ hy vọng về tình người, vì dù hoa trên con đường ấy có bị dọn đi, trang web này vẫn sẽ tồn tại mãi mãi để chúng ta tiếp tục an ủi linh hồn cô bé và giữ cho câu chuyện này không bị lãng quên.
+        </p>
+        <button class="send-flower-btn" type="button" data-i18n="sendFlowerButton">
+          Gửi em đoá hoa
+        </button>
+        <a class="story-link" href="#" target="_blank" rel="noopener noreferrer" data-i18n="storyLinkLabel">Tìm hiểu câu chuyện</a>
+      </div>
+
+      <!-- flower animation layer will live here in Stage 2 -->
+      <div class="flower-layer" aria-hidden="true"></div>
+    </section>
+
+    <section class="stats collapsed">
+      <button class="stats-toggle" type="button" aria-expanded="false">
+        <span class="stats-toggle-label" data-i18n="statsToggleLabel">Số liệu</span>
+        <span class="stats-toggle-icon">▾</span>
+      </button>
+
+      <div class="stats-body">
+        <div class="stats-grid">
+          <div class="stat-card">
+            <span class="stat-number" id="stat-total">–</span>
+            <span class="stat-label" data-i18n="statsTotalLabel" data-i18n-html>Tổng số hoa được gửi tới em<br>(từ trước đến nay)</span>
+          </div>
+          <div class="stat-card">
+            <span class="stat-number" id="stat-today">–</span>
+            <span class="stat-label" data-i18n="statsTodayLabel">Số hoa được gửi tới em hôm nay</span>
+            <span class="stat-date" id="stat-today-date"></span>
+          </div>
+        </div>
+
+        <div class="stats-country">
+          <h2 class="stats-subheading" data-i18n="statsByCountryLabel">Theo quốc gia</h2>
+          <ul class="country-list" id="country-list"></ul>
+        </div>
+
+        <div class="stats-feed">
+          <h2 class="stats-subheading" data-i18n="feedSectionLabel">Hoạt động gần đây</h2>
+          <ul class="feed-list" id="feed-list"></ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Reflection overlay: hidden by default, triggered in Stage 2 -->
+  <div class="reflection-overlay" hidden>
+    <div class="reflection-content">
+      <div class="reflection-step">
+        <img class="reflection-flower" src="" alt="" />
+        <p class="reflection-text" data-i18n="reflectionText" data-i18n-html>
+          Hãy dành một khoảng lặng.<br>Trong tâm trí, nói với em những điều bạn muốn nói.
+        </p>
+        <div class="reflection-timer">00:00</div>
+        <button class="reflection-close" type="button" data-i18n="reflectionClose">Gửi đi</button>
+      </div>
+
+      <div class="thankyou-step" hidden>
+        <p class="thankyou-text" data-i18n="toastMessage">
+          Cảm ơn bạn. Xem có bao nhiêu người đã gửi hoa ở số liệu.
+        </p>
+      </div>
+    </div>
+  </div>
+
+  <audio class="song" src="assets/song.mp3" preload="none"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
